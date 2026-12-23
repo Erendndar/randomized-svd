@@ -33,7 +33,7 @@ The notebook `RUNME.ipynb` reproduces all figures and numbers in the
 report. Run it from the top level of the repository:
 
 ```bash
-jupyter nbconvert --to notebook --execute --output RUNME_executed.ipynb RUNME.ipynb
+python -m nbconvert --to notebook --execute --output RUNME_executed.ipynb RUNME.ipynb
 ```
 
 Or open `RUNME.ipynb` in VS Code and choose Restart, then Run All.
