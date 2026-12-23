@@ -41,12 +41,12 @@ It should take about a minute or less.
 
 The notebook sections correspond to the following results:
 
-* Section 2: small 3 x 2 example (Figures 1 to 4)
-* Section 4.1: synthetic matrices with fast and slow decay (Figure 5)
-* Section 4.2: runtime comparison (Figure 6, `runtime_results.csv`)
-* Section 4.3: accuracy for different ranks (Figure 7,
+* Section 2: small 3 x 2 example (Figure 1)
+* Section 4.1: synthetic matrices with fast and slow decay
+* Section 4.2: runtime comparison (Table 1, `runtime_results.csv`)
+* Section 4.3: accuracy for different ranks (Figure 2,
   `accuracy_trials.csv`)
-* Section 4.4: oversampling and power iterations (Figure 8,
+* Section 4.4: oversampling and power iterations (Table 2,
   `parameter_trials.csv`)
 
 The results are saved to the main folder. Existing results will be
@@ -56,7 +56,7 @@ overwritten.
 ## Data and Random Seeds
 
 No external data is used. The test matrices are generated in the notebook
-with seed 42. The other seeds are 0-99 (Figure 3), 100-109 (accuracy and
+with seed 42. The other seeds are 0-99 (random sampling test), 100-109 (accuracy and
 parameter experiments), and 123 (runtime).
 
 Each runtime is the median of five runs after a warm-up run. Runtimes
